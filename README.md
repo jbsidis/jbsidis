@@ -1,9 +1,10 @@
-## 🎓 Josué Antonio Carranza Pérez (jbsidis) - Récord Académico
+## 🎓 Josué Antonio Carranza Pérez (jbsidis) - Hoja de Vida + Récord Académico
 
 
-| Foto de Perfil | Brief |
+
+| _____________________ |  |
 | :---: | :--- |
-| <img src="https://github.com" width="180" alt="Josué Antonio Carranza Pérez"> | Con 16 años de experiencia en Liderazgo Estratégico, Desarrollo de Liderazgo, ha liderado programas de desarrollo para Personal Operativo que incluyen a Directores de Industria, Gerentes de Proyecto, Gerentes de Operaciones, Vicepresidentes corporativos, Retorno de Inversión (ROI), en su tiempo libre contribuye a los programas sin fines de lucro o pro-bono [Python-For-Android](https://pypi.org/project/python-for-android/), [Sowingoodings](https://www.facebook.com/sowingoodings), entre otros. |
+| <img width="109.44" height="165.4" alt="JosueCarranza_FotoRecienteFormal_051926827 Josué Antonio Carranza Pérez" src="https://github.com/user-attachments/assets/2cb34c68-809b-4127-8a5c-df1f1d0b7f75" /> | <span style="font-size: 22px;">Con 16 años de experiencia en Liderazgo Estratégico, Desarrollo de Liderazgo, ha liderado programas de desarrollo para Personal Operativo que incluyen a Directores de Industria, Gerentes de Proyecto, Gerentes de Operaciones, Vicepresidentes corporativos, Retorno de Inversión (ROI), en su tiempo libre contribuye a los programas sin fines de lucro o pro-bono [Python-For-Android](https://pypi.org/project/python-for-android/), [Sowingoodings](https://www.facebook.com/sowingoodings), entre otros.</span> |
 
 ### 🌐 Contacto
 * **Stack Overflow:** [@jbsidis · Stack Overflow](https://stackoverflow.com/users/26360562/jbsidis?tab=profile)
