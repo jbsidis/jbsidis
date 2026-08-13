@@ -9,21 +9,15 @@
 ### 🌐 Contacto
 * **Stack Overflow:** [@jbsidis · Stack Overflow](https://stackoverflow.com/users/26360562/jbsidis?tab=profile)
 
----
 
 ## 💼 Experiencia Profesional
 
-### Gerente de Operaciones Senior (BPO)
-**Corporaciones Globales (Amazon, Walmart, Sony, AT&T, Visa, Mastercard, AMEX, Discover, Hilton, Comwave)** | *Enero 2016 – Diciembre 2021*
-* **Gestión de Cuentas:** Dirección de múltiples líneas de negocio (LOBs) bilingües con equipos de hasta 100 personas por línea de negocio.
-* **Áreas de Operación:** Atención al cliente B2C (inglés), ventas complejas, soporte técnico y análisis de riesgo crediticio.
-* **Alianzas Estratégicas:** Negociación y diseño de convenios institucionales con universidades y academias para establecer planes de carrera y formación técnica para los asociados.
-* **Desarrollo de Talento:** Mentoría y coaching avanzado para roles de liderazgo operativo (Business Intelligence, Gerentes de Escalación, Representantes de Desarrollo de Ventas).
-
-### Asistente del Director y Desarrollador Full-Stack
-**Ministerio de Educación (MINED) - Centro Escolar Vicente Acosta / Universidad Evangélica de El Salvador (UEES)** | *Enero 2012 – Diciembre 2013*
-* **Desarrollo Técnico:** Diseño y despliegue de la plataforma digital *Full-Stack* del Centro Escolar para la gestión de notas y control estudiantil.
-* **Gestión Educativa:** Administración del currículo académico y automatización del envío/corrección de calificaciones de las Modalidades Flexibles de Educación Media.
+| Rol | Corporaciones | Deberes & responsabilidades |
+| :--- | :--- | :--- |
+| **Director de Tecnología (Chief Technology Officer), CTO, Trainer para desarrollo fintech Stripe/HSM & SaaS** | • **VerifyMe, Inc.** (NASDAQ: [VRME](https://nasdaq.com)) CA, USA.<br>• **Madeblu, Inc.** Delaware, USA. | • Liderar negociaciones de alto nivel con ejecutivos de corporaciones globalmente reconocidas, incluyendo líderes con portafolios que exceden 500 Millones de ROI. Dirigencia tecnológica de desarrollo de producto y estrategias financieras. Cerré ofertas estratégicas y asocios con clientes multinacionales. Supervisé la implementación e innovación técnica en múltiples jurisdicciones.<br>• Entrenar y desarrollar liderazgos, recreación grupal y Gerenciamiento, comunicación con todos los niveles del personal desde trabajadores de Línea Frontal a Ejecutivos/Socios, desarrollo para materiales para entrenamientos e interpretación de requerimientos del cliente comercial, participación en Reclutamiento, Entrevistas de Trabajo, y entrevistas a staff para ser promovidos, reportería de Operaciones y Gerencia sobre el progreso de entrenamientos y formación.<br>• Diseño de materiales de entrenamiento, SOPs, presentaciones, portales SaaS, para mantener alta calidad de entrenamiento y evolucionandolo de acuerdo a resultados y búsqueda. Plantillas: • Supervisión e implementación técnica en múltiples territorios legales. Diseño de arquitecturas y entregables especializados: [MRB Microsoft](https://drive.google.com/file/d/1k8oDP6wnqwh_kvokP8wpgpJ9O2W_PC8U/view?usp=sharing), [Fintech & Bitcoin UGB](https://drive.google.com/file/d/1Z2z9gqU0G1NSSMQQXLV4C_ri64NylBmd/view?usp=sharing) (entregable freelance a estudiantes de la UGB), [Mobile & Desktop App for company](https://drive.google.com/file/d/1e2ty-W6O1EwsuFmGn2YN6kmzrDvX59Tg/view?usp=sharing), [Hiring & Onboarding Telus Digital Solution Architecture deliverable](https://drive.google.com/file/d/1JCQiA8dl4q-Dkm39TQJiIgRonQmLz2N8/view?usp=sharing).
+<br>• . **Duración:** *Feb 2024 – Feb 2026* (2 años)<br> |
+| **Gerente de Operaciones Senior** | **Corporaciones Globales:**<br>• Amazon.com, Inc.<br>• Walmart Inc.<br>• Sony Entertainment, Inc.<br>• AT&T Inc.<br>• Visa Inc.<br>• Mastercard Incorporated<br>• American Express Company<br>• Discover Financial Services, Inc.<br>• Hilton Worldwide Holdings Inc.<br>• Comwave Networks Inc. | **Duración:** *Ene 2016 – Dic 2021* (6 años)<br><br>**Gestión y Logros:**<br>• **Gestión de Cuentas:** Dirección de múltiples líneas de negocio (LOBs) bilingües con equipos de hasta 100 personas por LOB.<br>• **Áreas de Operación:** Atención al cliente B2C (inglés), ventas complejas, soporte técnico y análisis de riesgo crediticio.<br>• **Alianzas Estratégicas:** Negociación y diseño de convenios institucionales con universidades y academias para establecer planes de carrera y formación técnica para los asociados.<br>• **Desarrollo de Talento:** Mentoría y coaching avanzado para roles de liderazgo operativo (Business Intelligence, Gerentes de Escalación, Representantes de Desarrollo de Ventas). |
+| **Asistente del Director y Desarrollador Full-Stack** | • **Ministerio de Educación (MINED)**<br>• Centro Escolar Vicente Acosta<br>• Universidad Evangélica de El Salvador (UEES) | **Duración:** *Ene 2012 – Dic 2013* (2 años)<br><br>**Gestión y Logros:**<br>• **Desarrollo Técnico:** Diseño y despliegue de la plataforma digital *Full-Stack* del Centro Escolar para la gestión de notas y control estudiantil.<br>• **Gestión Educativa:** Administración del currículo académico y automatización del envío/corrección de calificaciones de las Modalidades Flexibles de Educación Media (EDUCAME). |
 
 ---
 
