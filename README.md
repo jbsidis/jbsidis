@@ -27,29 +27,25 @@
 | :--- | :--- |
 | **Estrategia en Litigios de Alto Impacto** | Diseñé y ejecuté estrategias legales y de negociación que resultaron en victorias contra corporaciones con valuaciones superiores a los **\$80 mil millones USD**.<br><br>Coordinó análisis jurídico y táctico en escenarios de alta complejidad, demostrando resiliencia y visión estratégica.<br><br>Posicioné intereses ciudadanos frente a conglomerados globales, logrando resultados verificables y de impacto mediático. |
 
+---
+### 🎓 Récord Académico
 
-
-### ⚖️ Educación Superior (Ciencias Jurídicas)
-* **Institución:** Universidad Gerardo Barrios (UGB)
-* **Carrera:** Licenciatura en Ciencias Jurídicas
-* **Código de Alumno:** CJNP089526 | **Estatus:** Activo
-* **Métricas Globales (Ciclo I - 2026):**
-  * **CUM (Coeficiente de Unidades de Mérito):** 8.9
-  * **Asignaturas Aprobadas:** 5 / **Reprobadas:** 0
-  * **Porcentaje de Aprobación:** 100%
-
-#### Calificaciones Obtenidas (Ciclo I - 2026)
-
-| Código | Materia / Asignatura | Nota | Estado |
-| :--- | :--- | :---: | :--- |
-| 1189 | Metodología de la Investigación | **9.6** | Aprobada |
-| 1238 | Filosofía del Derecho: Concepciones del Derecho | **9.5** | Aprobada |
-| 848  | Introducción al Estudio del Derecho | **9.3** | Aprobada |
-| 978  | Lógica Jurídica | **9.0** | Aprobada |
-| 849  | Teoría del Poder y del Estado | **7.3** | Aprobada |
-
+| Información Académica y Récord de Notas de la Universidad Gerardo Barrios | Documentación |
+| :--- | :---: |
+| ### ⚖️ Educación Superior (Ciencias Jurídicas)<br>• **Institución:** Universidad Gerardo Barrios (UGB)<br>• **Carrera:** Licenciatura en Ciencias Jurídicas<br>• **Código de Alumno:** CJNP089526 \| **Estatus:** Activo<br>• **Métricas Globales (Ciclo I - 2026):**<br>&nbsp;&nbsp;&nbsp;&nbsp;• **CUM (Coeficiente de Unidades de Mérito):** 8.9<br>&nbsp;&nbsp;&nbsp;&nbsp;• **Asignaturas Aprobadas:** 5 \| **Reprobadas:** 0<br>&nbsp;&nbsp;&nbsp;&nbsp;• **Porcentaje de Aprobación:** 100%<br><br>#### Calificaciones Obtenidas (Ciclo I - 2026)<br>**Código** \| **Materia / Asignatura** \| **Nota** \| **Estado**<br>‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾<br>**1189** \| Metodología de la Investigación \| **9.6** \| Aprobada<br>**1238** \| Filosofía del Derecho: Concepciones del Derecho \| **9.5** \| Aprobada<br>**848** \| Introducción al Estudio del Derecho \| **9.3** \| Aprobada<br>**978** \| Lógica Jurídica \| **9.0** \| Aprobada<br>**849** \| Teoría del Poder y del Estado \| **7.3** \| Aprobada | <img width="1467" height="894" alt="Josué Carranza está estudiando para ser abogado" src="https://github.com/user-attachments/assets/d05db08c-5c31-4479-9510-3c5b02ae5dbc" /> |
 ---
 
+### 📜 Formación Académica Extracurricular - Certificaciones Profesionales Avanzadas
+
+| Certificación | Tiempo Aproximado para dominarlo (puede variar) | Verificar en línea |
+| :--- | :---: | :--- |
+| **Azure Solutions Architect Expert (Ambas certificaciones: AZ-104 & AZ-305)** | 9 – 12 meses | <img width="541" height="534" alt="image" src="https://github.com/user-attachments/assets/8aaae1f9-e0cd-456a-a479-4e2780b8ef7e" /><br><br>Verifica la credencial [Solutions Architect AZ-305, Azure Administrator AZ-104](https://learn.microsoft.com/en-us/users/jbsidis/credentials/cff637f713d86ca) |
+| **Artificial Intelligence Engineer Microsoft Azure Cloud (Certificación AI-102: Ingeniero de Inteligencia Artificial)** | 4 – 6 meses | <img width="541" height="537" alt="image" src="https://github.com/user-attachments/assets/9360c4bd-f0b0-4d26-afd0-780af155b24b" /><br><br>Verifica la credencial [Azure AI Engineer AI-102](https://learn.microsoft.com/en-us/users/jbsidis/credentials/c0f2882e6079969f) |
+| **Technical Migrations Delivery Architect Of different OS and server workloads (Block64 Technical Delivery Architect: Arquitecto de Migraciones de Servidores)** | 8 – 12 meses | <img width="546" height="545" alt="image" src="https://github.com/user-attachments/assets/d1bcea2c-9c45-430b-b7be-5f7d8ef8fb27" /><br><br>Verifica la credencial [Migration Delivery Architect servers and datacenters Block64](https://www.credly.com/badges/36eff132-c02e-4023-9ba7-41e4eedb9a5e/public_url) |
+| **Google Cloud Platform (GCP): Professional Google Cloud Architect Arquitecto Profesional de Google Cloud** | 6 – 9 meses | <img width="632" height="630" alt="image" src="https://github.com/user-attachments/assets/41e66112-047d-47f9-b225-888791def96b" /><br><br>Verifica la credencial oficial de Google directamente en el siguiente [GCP Architect](https://www.credly.com/badges/d7fee811-eff4-4531-bf3e-b48a0462e3b5/public_url) |
+
+
+---
 ### 🏫 Educación Media (Bachillerato)
 * **Institución:** Centro Escolar "Vicente Acosta", Sede EDUCAME (Apopa, San Salvador)
 * **Modalidad:** Educación Semipresencial
@@ -66,6 +62,9 @@
 | Estudios Sociales y Cívica | **9** | NUEVE | Aprobada |
 | Lenguaje y Literatura | **8** | OCHO | Aprobada |
 
+<img width="714" height="893" alt="image" src="https://github.com/user-attachments/assets/99f13574-84ca-4b05-a0b8-851ca6e91f04" />
+
+
 #### Calificaciones de Primer Año de Bachillerato (Ciclo 2012)
 
 | Asignatura (Área de Formación Básica) | Nota (Número) | Letras | Resultado |
@@ -76,20 +75,27 @@
 | Idioma Extranjero | **9** | NUEVE | Aprobada |
 | Estudios Sociales y Cívica | **8** | OCHO | Aprobada |
 
----
-
-## 📜 Formación Extracurricular y Certificaciones Avanzadas
-
-| Certificación | Especialidad Técnica | Tiempo estimado de dominio | Credencial / Enlace |
-| :--- | :--- | :---: | :---: |
-| **Azure Solutions Architect Expert** | Diseño de Arquitectura Cloud (AZ-104 & AZ-305) | 9 – 12 meses | [Verificar Credencial](https://learn.microsoft.com/en-us/users/jbsidis/credentials/cff637f713d86ca) |
-| **Artificial Intelligence Engineer** | Ingeniero de IA en Microsoft Azure Cloud (AI-102) | 4 – 6 meses | [Verificar Credencial](https://learn.microsoft.com/en-us/users/jbsidis/credentials/c0f2882e6079969f) |
-| **Technical Migrations Delivery Architect** | Arquitecto de Migraciones de Servidores y Datacenters (Block64) | 8 – 12 meses | [Verificar Credencial](https://www.credly.com/badges/36eff132-c02e-4023-9ba7-41e4eedb9a5e/public_url) |
-| **Professional Google Cloud Architect** | Arquitecto Profesional de Google Cloud (GCP) | 6 – 9 meses | [Verificar Credencial](https://www.credly.com/badges/d7fee811-eff4-4531-bf3e-b48a0462e3b5/public_url) |
+<img width="698" height="896" alt="image" src="https://github.com/user-attachments/assets/b55442f9-3cf5-42a0-87b5-56b32b0c7df4" />
 
 
 ---
 
-## ⚖️ Hitos Especiales: Estrategia en Litigios de Alto Impacto
-* **Litigación Corporativa:** Diseño y ejecución de estrategias legales y tácticas de negociación internacional contra corporaciones multinacionales con valuaciones financieras superiores a los **$80 Billones USD**.
-* **Defensa Civil:** Coordinación jurídica en escenarios corporativos complejos, logrando victorias verificables y de alto impacto mediático en favor de los intereses ciudadanos.
+#### Tercer Ciclo de Educación Básica (9° Grado)
+* **Institución:** Complejo Educativo Profesora María Amanda Artiga de Villalta
+* **Sección:** "C" | **Fecha de Emisión:** 25 de Noviembre de 2011
+
+| Asignatura | Calificación | Rendimiento Moral y Cívico (Conducta) | Concepto |
+| :--- | :---: | :--- | :---: |
+| **Ciencia, Salud y Medio Ambiente** | **10** | Se respeta a sí mismo (a) y a los demás | **Excelente** |
+| **Inglés** | **10** | Convive de forma armónica y solidaria | **Excelente** |
+| **Lenguaje y Literatura** | **9** | Toma decisiones responsablemente | **Excelente** |
+| **Matemática** | **9** | Cumple sus deberes y ejerce sus derechos | **Excelente** |
+| **Estudios Sociales y Cívica** | **9** | Practica valores morales y cívicos | **Excelente** |
+| **Educación Física** | **8** | *Escala Global de Evaluación Conductual* | *Excelente (E)* |
+
+<img width="1132" height="872" alt="image" src="https://github.com/user-attachments/assets/72c99c62-8fda-441e-a4d5-0bee5ee60d54" />
+
+---
+
+## ⚖️ Versión PDF de Hoja de Vida en Google Drive
+* **Accede a mi perfil y click en enlace Google Drive** [JosueCarranza_Hoja_de_Vida_2026](https://www.facebook.com/profile.php?id=61585283291864).
