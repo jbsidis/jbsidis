@@ -17,6 +17,34 @@
 |  |  |  |
 | <img width="816" height="1056" alt="Page 8" src="https://github.com/user-attachments/assets/270a1a5a-facd-429d-9f18-5e0160fbfec7" /> | <img width="1080" height="1080" alt="rect3-1-2" src="https://github.com/user-attachments/assets/2d9e65d7-44a6-409a-adb4-2f7ec379f99e" /> | **Subordinarme a la Constitución de la República de El Salvador** |
 
+
+**Tribunal Supremo Electoral de El Salvador. 2. Inscríbase**
+
+En el Registro de Candidaturas la planilla de candidatos a diputados propietarios y suplentes a la Asamblea Legislativa postulados por el Partido Político Alianza Republicana Nacionalista (ARENA) para contender en la elección que se celebrará el veintiocho de febrero de dos mil veintisiete por la circunscripción electoral en el Extranjero; en el orden establecido por el instituto político, siendo el siguiente:
+
+- **Candidato a primer diputado propietario:** José Onofre Trejo Enríquez;
+- **Candidato a segundo diputado propietario:** Harold Alberto Martínez Rodríguez;
+- **Candidato a tercer diputado propietario:** Óscar Noé Montoya Martínez;
+- **Candidato a cuarto diputado propietario:** Luis Humberto Ruiz Menjívar;
+- **Candidata a quinta diputada propietaria:** Lorena Beatriz Hernández Montano;
+- **Candidato a sexto diputado propietario:** **Josué Antonio Carranza Pérez**;
+- **Candidata a primera diputada suplente:** Aracely Carolina López Nunfio;
+- **Candidata a segunda diputada suplente:** Yanira Elizabeth Saquil Abarca;
+- **Candidata a tercera diputada suplente:** Olivia Isabel Marroquín de Alas;
+- **Candidata a cuarta diputada suplente:** Jaqueline Marisol López Beltrán;
+- **Candidata a quinta diputada suplente:** Karen Guadalupe Domínguez de Méndez;
+- **Candidato a sexto diputado suplente:** **Benjamín Arturo Orellana Blanco**.
+
+**3. Publíquese**
+
+Publíquese la presente resolución en el sitio web del Tribunal.
+
+**4. Notifíquese**
+
+Notifíquese la presente resolución y el detalle de inscripción de candidatos a diputados de Asamblea Legislativa propuestos por el Instituto Político Alianza Republicana Nacionalista (ARENA) por la circunscripción electoral en el Extranjero a la persona autorizada por el partido político a través del medio técnico señalado.
+
+
+
 ## 💼 Experiencia Profesional
 
 | Rol | Corporaciones | Deberes & responsabilidades |
