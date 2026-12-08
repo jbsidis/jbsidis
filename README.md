@@ -10,6 +10,13 @@
 * **Stack Overflow:** [@jbsidis · Stack Overflow](https://stackoverflow.com/users/26360562/jbsidis?tab=profile)
 
 
+## 💼 Candidaturas para Elección de Poder Público
+
+| Resolución del Tribunal Supremo Electoral | Papeleta / Foto | Deberes & responsabilidades |
+| :---: | :---: | :--- |
+|  |  |  |
+| <img width="816" height="1056" alt="Page 8" src="https://github.com/user-attachments/assets/270a1a5a-facd-429d-9f18-5e0160fbfec7" /> | <img width="1080" height="1080" alt="rect3-1-2" src="https://github.com/user-attachments/assets/2d9e65d7-44a6-409a-adb4-2f7ec379f99e" /> | **Subordinarme a la Constitución de la República de El Salvador** |
+
 ## 💼 Experiencia Profesional
 
 | Rol | Corporaciones | Deberes & responsabilidades |
