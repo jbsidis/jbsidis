@@ -17,8 +17,11 @@
 |  |  |  |
 | <img width="816" height="1056" alt="Page 8" src="https://github.com/user-attachments/assets/270a1a5a-facd-429d-9f18-5e0160fbfec7" /> | <img width="1080" height="1080" alt="rect3-1-2" src="https://github.com/user-attachments/assets/2d9e65d7-44a6-409a-adb4-2f7ec379f99e" /> | **Subordinarme a la Constitución de la República de El Salvador** |
 
-**Tribunal Supremo Electoral de El Salvador, menciona como requisito de foto de candidatos en papeleta, usar la DB de RNPN**, hence:
-<img width="1080" height="1080" alt="GITHUB VAR TSE DICTA 09 DIC 20261" src="https://github.com/user-attachments/assets/43428f9d-ca9c-4835-926f-4d6fce4774e6" />
+**Tribunal Supremo Electoral de El Salvador, menciona como requisito de foto de candidatos en papeleta, usar la DB de RNPN**
+
+Foto Documento Único de Identidad del RNPN:
+
+<img width="400" height="400" alt="GITHUB VAR TSE DICTA 09 DIC 20261" src="https://github.com/user-attachments/assets/43428f9d-ca9c-4835-926f-4d6fce4774e6" />
 
 
 **Tribunal Supremo Electoral de El Salvador. 2. Inscríbase**
