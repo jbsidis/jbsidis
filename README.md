@@ -8,7 +8,12 @@
 
 ### 🌐 Contacto
 * **Stack Overflow:** [@jbsidis · Stack Overflow](https://stackoverflow.com/users/26360562/jbsidis?tab=profile)
+---
+## 💼 (Prevista) Versión Preliminar sin Editar del Último Entregable del Primer Año de Ciencias Jurídicas
 
+| Portada | Descripción |
+| :---: | :--- |
+| <img width="811" height="1051" alt="page1" src="https://github.com/user-attachments/assets/eb4bb179-0cec-4c3b-8602-2ba592385319" /> | **PROYECTO FINAL**<br>**A2 \| CII-2026**<br><br>**ENSAYO EXPLICATIVO SOBRE VICTIMOLOGÍA NACIONAL E INTERNACIONAL DENTRO DE UN ESTADO SOCIAL Y DEMOCRÁTICO DE DERECHO**<br><br>[📄 Sociología Jurídica CII2026 — Ensayo Explicativo sobre Victimología - Josué Antonio Carranza Pérez (CJNP089526)](https://drive.google.com/file/d/1aRybi5xT6VF-lY8pDrsihzudbmy2kYp6/view?usp=sharing)<br><br>**¿No has podido acceder al documento?**<br>Puedes escribirme directamente a [shadowheart691@gmail.com](mailto:shadowheart691@gmail.com) y con gusto te compartiré una copia en formato PDF. |
 
 ## 💼 Candidaturas para Elección de Poder Público
 
